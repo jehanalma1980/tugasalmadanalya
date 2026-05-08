@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+   
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page SMK PGRI 1 NGAWI</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    
+    <nav>
+        <div class="logo-area">
+            <img src="images/logo sklh.png" alt="Logo Sekolah">
+            <h2>SMKS PGRI 1 NGAWI</h2>
+        </div>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="about.html">Tentang</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+    <section class="hero-slideshow">
+        <div class="bg-slideshow" id="bg-slideshow">
+            <div class="overlay">
+                <!-- Slideshow Controls -->
+                <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+                <a class="next" onclick="changeSlide(1)">&#10095;</a>
+                
+                <div class="dots-container">
+                    <span class="dot" onclick="currentSlide(0)"></span>
+                    <span class="dot" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+
+    <div class="jurusan-section">
+        <h2 style="text-align:center; margin-bottom: 40px; color: var(--orange); font-size: 2.5rem;">Program Keahlian Kami</h2>
+        <div class="jurusan-grid">
+            <a href="#dkv" class="jurusan-box">
+                <img src="images/dkv.png" alt="Jurusan DKV">
+            </a>
+            <a href="#dpib" class="jurusan-box">
+                <img src="images/dpib.png" alt="Jurusan DPIB">
+            </a>
+            <a href="#perhotelan" class="jurusan-box">
+                <img src="images/ph.png" alt="Jurusan Perhotelan">
+            </a>
+            <a href="#titl" class="jurusan-box">
+                <img src="images/titl.png" alt="Jurusan TITL">
+            </a>
+            <a href="#tkjt" class="jurusan-box">
+                <img src="images/tkjt.png" alt="Jurusan TKJT">
+            </a>
+            <a href="#tkr" class="jurusan-box">
+                <img src="images/tkr.png" alt="Jurusan TKR">
+            </a>
+            <a href="#tsm" class="jurusan-box">
+                <img src="images/tsm.png" alt="Jurusan TSM">
+            </a>
+            <a href="#tpm" class="jurusan-box">
+                <img src="images/tpm.png" alt="Jurusan TPM">
+            </a>
+        </div>
+    </div>
+
+    <section class="about-short">
+        <div>
+            <h1 style="color:var(--orange); font-weight: bold; font-size: 2.8rem; margin-bottom: 5px;">SMK PGRI 1 NGAWI</h1>
+            <h2 style="color:var(--orange); font-size: 1.5rem; font-weight: normal; margin-bottom: 15px;">SMK PUSAT KEUNGGULAN</h2>
+            <p>SMK PGRI 1 Ngawi adalah sebuah sekolah yang menjadi sekolah Pusat Keunggulan di Kabupaten Ngawi. SMK PGRI 1 Ngawi atau biasa disebut GRISA memiliki sekitar 2500 siswa dan di bagi menjadi 10 Program Studi, antara lain Desain Komunikasi Visual, Teknik Sepeda Motor, Teknik Kendaraan Ringan, Desain Pemodelan dan Infomasi Bangunan, Teknik Instalasi Listrik, Teknik Komputer dan Jaringan, Perhotelan, Teknik Otomasi Industri, Teknik Pemesinan, Kontruksi Gedung Sanitasi dan Perawatan.</p>
+        </div>
+        <img src="images/grisa.jpg" alt="Foto Sekolah">
+    </section>
+
+    <section class="jurusan-detail-section">
+        <div id="tpm" class="jurusan-detail-box">
+            <h3 style="color: var(--orange); font-weight: bold;">Teknik Pemesinan</h3>
+            <p><strong>Kemampuan yang dikuasai:</strong><br>
+            1. Mengoperasikan Mesin Bor, Mesin Gerinda, Mesin Bubut, Mesin Frais secara konvensional maupun berbasis komputer (CNC).<br>
+            2. Membuat produk bagian-bagian konstruksi mesin dengan menggunakan perkakas tangan maupun dengan mesin.<br>
+            3. Memprogram pembuatan benda kerja dengan mesin CNC melalui aplikasi CNC.</p>
+        </div>
+
+        <div id="tsm" class="jurusan-detail-box">
+            <h3 style="color: var(--orange); font-weight: bold;">Teknik Sepeda Motor</h3>
+            <p>Secara khusus tujuan Kompetensi Keahlian Teknik Sepeda Motor adalah membekali pesertadidik dengan keterampilan, pengetahuan dan sikap agar kompeten dalam hal berikut:<br><br>
+            1. Perawatan dan perbaikan engine sepeda motor<br>
+            2. Perawatan dan perbaikan sistem pemindah tenaga sepeda motor<br>
+            3. Perawatan dan perbaikan chasis dan suspensi sepeda motor<br>
+            4. Perawatan dan perbaikan sistem kelistrikan sepeda motor.</p>
+        </div>
+
+        <div id="tkr" class="jurusan-detail-box">
+            <h3 style="color: var(--orange); font-weight: bold;">Teknik Kendaraan Ringan</h3>
+            <p><strong>Kemampuan yang dikuasai:</strong><br>
+            1. Menguasai layanan dasar (basic service) otomotif; baik Motor Bensin maupun Motor Diesel.<br>
+            2. Menguasai teknik perawatan dan pemeliharaan Motor Bensin maupun Motor Diesel.<br>
+            3. Menguasai Sistem Kelistrikan Kendaraan Bermotor.<br>
+            4. Melaksanakan bongkar pasang sistem rem, kemudi, dan roda mobil.</p>
+        </div>
+
+        <div id="tkjt" class="jurusan-detail-box">
+            <h3 style="color: var(--orange); font-weight: bold;">Teknik Komputer dan Jaringan</h3>
+            <p><strong>Capaian pembelajaran</strong><br><br>
+            <strong>Visi Program keahlian:</strong><br>
+            "mencetak tenaga profesional di bidang teknik komputer jaringan berstandar internasional selaras dengan perkembangan IPTEK yang di landasi dengan imtaq."<br><br>
+            <strong>Misi Program Keahlian:</strong><br>
+            - Memberdayakan semua potensi yang ada<br>
+            - Meningkatkan sumber daya manusia berjiwa wirausaha yang berwawasan global<br>
+            - Meningkatkan pembelajaran tuntas<br>
+            - Meningkatkan kerjasama dengan DU/DI<br>
+            - Meningkatkan sarana dan prasarana praktek yang selaras dengan perkembangan IPTEK.</p>
+        </div>
+
+        <div id="titl" class="jurusan-detail-box">
+            <h3 style="color: var(--orange); font-weight: bold;">Teknik Instalasi Tenaga Listrik</h3>
+            <p><strong>Kemampuan yang dikuasai:</strong><br>
+            1. Menggambar/merencanakan rangkaian Instalasi Listrik Tenaga dan Industri.<br>
+            2. Mengoperasikan Instalasi Motor Listrik.<br>
+            3. Menguasai perakitan PLC (Programmable Logic Control).<br>
+            4. Membuat Pengendali Listrik Industri.</p>
+        </div>
+
+        <div id="perhotelan" class="jurusan-detail-box">
+            <h3 style="color: var(--orange); font-weight: bold;">Perhotelan</h3>
+            <p>Membantu siswa untuk memiliki pengetahuan dan ketrampilan perhotelan, khususnya bidang Front Office dan Housekeeping. Lulusan diharapkan dapat berkerja di hotel, kapal pesiar, restauran, laundry dan industri sejenisnya, serta berwirausaha di bidang tersebut.<br><br>
+            Lulusan jurusan perhotelan dipersiapkan untuk menjadi tenaga perhotelan yang memiliki pengetahuan dan keterampilan bidang perhotelan dalam semua departemen hotel dengan ditunjang oleh sikap dan kepribadian sebagai seorang pelaksana hotel yang professional.</p>
+        </div>
+
+        <div id="dpib" class="jurusan-detail-box">
+            <h3 style="color: var(--orange); font-weight: bold;">Desain Pemodelan dan Informasi Bangunan</h3>
+            <p>Jurusan teknik bangunan merupakan salah satu bidang studi di sekolah SMK yang sedikit peminatnya jika dibanding dengan jurusan teknik mesin atau informatika, disini sebenarnya ada peluang besar bagi calon seleksi penerimaan siswa baru untuk bisa diterima disekolah favorit dengan memilih jurusan bangunan.</p>
+        </div>
+
+        <div id="dkv" class="jurusan-detail-box">
+            <h3 style="color: var(--orange); font-weight: bold;">Desain Komunikasi Visual</h3>
+            <p>Jurusan Desain Komunikasi Visual (DKV) adalah bidang studi yang mempelajari cara menyampaikan pesan, ide, atau informasi secara kreatif menggunakan elemen visual seperti gambar, tipografi, dan warna. Mahasiswa DKV menggabungkan seni dan teknologi untuk menciptakan karya komunikatif, mulai dari desain grafis, ilustrasi, branding, hingga animasi.<br><br>
+            <strong>Apa yang Dipelajari di Jurusan DKV?</strong><br>
+            Selama perkuliahan, mahasiswa akan mempelajari berbagai mata kuliah yang mengasah kemampuan teknis dan konseptual:<br>
+            - <strong>Dasar Desain & Komunikasi:</strong> Tipografi, ilustrasi, fotografi, videografi, dan sketsa.<br>
+            - <strong>Desain Komputer Grafis:</strong> Penggunaan perangkat lunak desain seperti Adobe Illustrator, Photoshop, dan software animasi.<br>
+            - <strong>Psikologi Visual & Branding:</strong> Mempelajari bagaimana visual memengaruhi persepsi manusia untuk menciptakan branding, logo, dan strategi periklanan yang efektif.<br>
+            - <strong>Manajemen Kreatif:</strong> Melatih pemikiran inovatif, manajemen proyek, dan kerja tim.</p>
+        </div>
+    </section>
+
+    <section class="support-section">
+        <h2 style="color: var(--orange);">Tim Support Kami</h2>
+        <div class="support-logos">
+            <img src="images/almaa.jpeg" alt="Support 1">
+            <img src="images/tkja.jpeg" alt="Support 2">
+            <img src="images/alya.jpeg" alt="Support 3">
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>SMKS PGRI 1 NGAWI</strong></p>
+        <p>Jl. Rajawali No.32, Beran, Kec. Ngawi, Kab. Ngawi, Jawa Timur</p>
+        <p>Telepon: (0351) 746081</p>
+        <p>Email: tatausahasmkpgri1ngawi@gmail.com</p>
+    </footer>
+
+    <script>
+        const images = [
+            'images/foto1.jpg',
+            'images/foto2.jpg',
+            'images/foto3.jpg'
+        ];
+        let currentIndex = 0;
+        const bgSlideshow = document.getElementById('bg-slideshow');
+        const dots = document.querySelectorAll('.dot');
+
+        function updateSlide(index) {
+            bgSlideshow.style.backgroundImage = `linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('${images[index]}')`;
+            dots.forEach(dot => dot.classList.remove('active'));
+            if(dots[index]) dots[index].classList.add('active');
+        }
+
+        function changeSlide(step) {
+            currentIndex += step;
+            if (currentIndex >= images.length) currentIndex = 0;
+            if (currentIndex < 0) currentIndex = images.length - 1;
+            updateSlide(currentIndex);
+            resetInterval();
+        }
+
+        function currentSlide(index) {
+            currentIndex = index;
+            updateSlide(currentIndex);
+            resetInterval();
+        }
+
+        let slideInterval = setInterval(() => {
+            changeSlide(1);
+        }, 5000);
+
+        function resetInterval() {
+            clearInterval(slideInterval);
+            slideInterval = setInterval(() => {
+                changeSlide(1);
+            }, 5000);
+        }
+
+        // Initialize first slide
+        updateSlide(0);
+    </script>
+</body>
+</html>
